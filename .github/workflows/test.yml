@@ -5,6 +5,9 @@ on: [push, pull_request]
 env:
   FORCE_COLOR: 2
 
+permissions:
+  contents: read  # check out the repository
+
 jobs:
   run:
     name: Node ${{ matrix.node }} on ${{ matrix.os }}
